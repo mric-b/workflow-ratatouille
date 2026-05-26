@@ -1,0 +1,32 @@
+[project]
+name = "ratatouille"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    # SDK Mistral pour les appels LLM
+    "mistralai",
+    # Framework officiel Mistral Workflows pour orchestrer les étapes visibles dans Studio
+    "mistralai-workflows[mistralai]",
+    # SDK AgentMail pour l'envoi et la réception d'emails
+    "agentmail",
+    # Lecture des variables d'environnement depuis .env
+    "python-dotenv",
+    # Validation des structures de données (sorties LLM, persistance JSON)
+    "pydantic",
+    # Client Supabase (PostgreSQL) — remplace local_state.json à partir du Palier 2
+    "supabase",
+    # Framework HTTP minimaliste avec validation Pydantic native (Palier 3C)
+    "fastapi",
+    # Serveur ASGI pour exécuter FastAPI en local (et sur Railway)
+    "uvicorn",
+    # Vérification des signatures de webhooks AgentMail (Palier 3C-D)
+    "svix>=1.94.0",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pytest",
+]

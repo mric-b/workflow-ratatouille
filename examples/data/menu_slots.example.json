@@ -1,0 +1,11 @@
+{
+  "slots": [
+    { "day": "lundi", "meal": "dîner" },
+    { "day": "mardi", "meal": "déjeuner" },
+    { "day": "mardi", "meal": "dîner" },
+    { "day": "mercredi", "meal": "déjeuner" },
+    { "day": "mercredi", "meal": "dîner" },
+    { "day": "jeudi", "meal": "dîner" },
+    { "day": "vendredi", "meal": "dîner" }
+  ]
+}
