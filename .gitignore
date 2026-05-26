@@ -1,5 +1,7 @@
-# Secrets — ne jamais commiter
+# Secrets
 .env
+.env.*
+!.env.example
 
 # Logs
 *.log
